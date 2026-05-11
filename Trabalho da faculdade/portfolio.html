@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Vitor Leite Aguiar</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">VLA</div>
+    <label class="nav-toggle" for="nav-check">☰</label>
+    <input type="checkbox" id="nav-check" />
+    <ul class="nav-links">
+      <li><a href="index.html">Sobre Mim</a></li>
+      <li><a href="formacao.html">Formação</a></li>
+      <li><a href="portfolio.html" class="active">Portfólio</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-inner">
+    <div class="inner-header">
+      <div class="about-tag">Portfólio</div>
+      <h1>Meus <span>Projetos</span></h1>
+      <p class="inner-subtitle">Trabalhos desenvolvidos ao longo da minha formação em Segurança da Informação.</p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <div class="project-card">
+        <div class="project-icon">🔐</div>
+        <div class="project-content">
+          <div class="project-tag">Segurança</div>
+          <h3>Análise de Vulnerabilidades em Rede Local</h3>
+          <p>Mapeamento de dispositivos e análise de brechas de segurança em uma rede doméstica utilizando ferramentas open source.</p>
+          <div class="project-techs">
+            <span>Linux</span><span>Nmap</span><span>Wireshark</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🌐</div>
+        <div class="project-content">
+          <div class="project-tag">Web</div>
+          <h3>Site Pessoal — Portfólio</h3>
+          <p>Desenvolvimento de site pessoal responsivo com múltiplas páginas, utilizando HTML e CSS puros, sem frameworks.</p>
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🛡️</div>
+        <div class="project-content">
+          <div class="project-tag">Criptografia</div>
+          <h3>Criptografia de Mensagens com Python</h3>
+          <p>Implementação de algoritmos de criptografia simétrica para proteger mensagens em trânsito, com interface de linha de comando.</p>
+          <div class="project-techs">
+            <span>Python</span><span>Criptografia</span><span>CLI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">📋</div>
+        <div class="project-content">
+          <div class="project-tag">Redes</div>
+          <h3>Configuração de Firewall com iptables</h3>
+          <p>Estudo e aplicação de regras de firewall no Linux para filtrar tráfego de entrada e saída em ambiente controlado.</p>
+          <div class="project-techs">
+            <span>Linux</span><span>iptables</span><span>Redes</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>

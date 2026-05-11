@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Vitor Leite Aguiar</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">VLA</div>
+    <label class="nav-toggle" for="nav-check">☰</label>
+    <input type="checkbox" id="nav-check" />
+    <ul class="nav-links">
+      <li><a href="index.html">Sobre Mim</a></li>
+      <li><a href="formacao.html">Formação</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="contato.html" class="active">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-inner">
+    <div class="inner-header">
+      <div class="about-tag">Contato</div>
+      <h1>Fale <span>Comigo</span></h1>
+      <p class="inner-subtitle">Tem alguma dúvida ou proposta? Preencha o formulário abaixo.</p>
+    </div>
+
+    <div class="contact-layout">
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <p class="contact-label">E-mail</p>
+            <a href="mailto:vitorleiteaguiar@gmail.com">vitorleiteaguiar@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <p class="contact-label">Localização</p>
+            <p>Brasil</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🎓</div>
+          <div>
+            <p class="contact-label">Curso</p>
+            <p>Segurança da Informação — UNINTER</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" action="mailto:vitorleiteaguiar@gmail.com" method="get">
+        <div class="form-group">
+          <label for="name">Nome</label>
+          <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Assunto</label>
+          <input type="text" id="subject" name="subject" placeholder="Sobre o que deseja falar?" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="body" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Enviar Mensagem</button>
+      </form>
+
+    </div>
+  </main>
+
+</body>
+</html>
